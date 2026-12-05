@@ -1,92 +1,60 @@
-# 🚌 Bus Reservation System
+# Bus Reservation System
 
-A console-based Bus Reservation System developed using **Python**. This project allows users to view available buses, check seat availability, book tickets, cancel reservations, and search booking details.
+A console-based bus booking program in Python. I built it to practice
+object-oriented programming and file handling by making something that
+behaves like a real booking system.
 
-## 📌 Features
+## What it does
 
-- 🚌 **View Buses:** Display available buses, routes, timings, and ticket fares.
-- 💺 **Seat Availability:** Check booked and available seats.
-- 🎫 **Book Tickets:** Reserve seats by entering passenger details.
-- 💰 **Fare Calculation:** Automatically calculate ticket fares based on passenger age.
-  - Children below 12 years get a 50% discount.
-  - Senior citizens (60 years and above) get a 30% discount.
-- ❌ **Cancel Tickets:** Cancel existing reservations and release seats.
-- 📋 **View Booking:** Display complete booking details using a booking ID.
-- 🔍 **Search Booking:** Search bookings using passenger names or booking IDs.
-- 💾 **Data Persistence:** Save and load booking information using a text file.
+- Shows available buses with route, departure time, and fare
+- Checks which seats are booked and which are free
+- Books tickets using passenger details
+- Applies age-based fares: 50% off for children under 12, 30% off for
+  seniors (60+)
+- Cancels a booking and frees the seat
+- Looks up a booking by booking ID, or searches by passenger name
+- Saves bookings to `bookings.txt` so they're still there next time you run it
 
-## 🛠️ Technologies Used
+## Current routes
 
-- Python 3
-- Object-Oriented Programming (OOP)
-- File Handling
-- Lists, Dictionaries, and Sets
-- Functions and Conditional Statements
-- Exception Handling
+| Bus ID | Route          | Departure | Fare |
+|--------|----------------|-----------|------|
+| B101   | Pune – Mumbai  | 08:00 AM  | ₹450 |
+| B102   | Pune – Nashik  | 09:30 AM  | ₹350 |
 
-## 🚌 Available Bus Routes
+## How to run
 
-| Bus ID | Route | Departure | Fare |
-|---|---|---|---|
-| B101 | Pune – Mumbai | 08:00 AM | ₹450 |
-| B102 | Pune – Nashik | 09:30 AM | ₹350 |
-
-## 📂 Project Structure
-
-```text
-Bus-Reservation-System/
-│
-├── Bus_Booking_System.py
-├── README.md
-└── bookings.txt (created automatically)
-```
-
-## 🚀 How to Run the Project
-
-**Step 1:** Clone the repository.
+You need Python 3. There are no external libraries.
 
 ```bash
-git clone https://github.com/Adiz24/Bus-Reservation-System.git
-```
-
-**Step 2:** Navigate to the project directory.
-
-```bash
-cd Bus-Reservation-System
-```
-
-**Step 3:** Run the Python file.
-
-```bash
+git clone https://github.com/Adiz24/[exact-repo-name].git
+cd [exact-repo-name]
 python Bus_Booking_System.py
 ```
 
-**Step 4:** Follow the menu displayed in the terminal to use the system.
+`bookings.txt` is created automatically on the first booking.
 
-## 📚 Concepts Practiced
+## Example run
 
-- Classes and Objects
-- Constructors (`__init__`)
-- Functions and Modular Programming
-- File Handling (`open`, `read`, `write`)
-- Exception Handling (`try-except`)
-- Data Structures (List, Dictionary, Set)
-- Data Validation and Conditional Logic
+```text
+[paste a real terminal output here: show the menu and one booking]
+```
 
-## 🔮 Future Improvements
+## How it's built
 
-- Add a Graphical User Interface (GUI).
-- Integrate a database such as MySQL.
-- Add more bus routes and schedules.
-- Implement online payment functionality.
-- Add an admin panel for bus management.
+- A [class name] class holds [what it stores], and [other class] handles
+  [what it does].
+- I used [a dictionary / set / list] to track seats because [your reason].
+- Bookings are saved in `bookings.txt` as [describe the format briefly].
 
-## 👨‍💻 Author
+## Problems I ran into
 
-**Aditya Gupta**
+- [One real bug or design problem, and how you fixed it.
+  For example: what went wrong when you cancelled a ticket, or when
+  the program was restarted.]
 
-- GitHub: [Adiz24](https://github.com/Adiz24)
+## What I'd improve
 
----
-
-⭐ If you find this project useful, feel free to star the repository!
+- Move bookings from a text file to a database such as MySQL
+- Add more routes
+- Add a simple GUI
