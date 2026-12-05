@@ -1,60 +1,85 @@
-# Bus Reservation System
+# 🚌 Bus Reservation System
 
-A console-based bus booking program in Python. I built it to practice
-object-oriented programming and file handling by making something that
-behaves like a real booking system.
+A console-based Bus Reservation System developed using Python. This project allows users to view available buses, check seat availability, book tickets, cancel reservations, and search booking details.
 
-## What it does
+## 📌 Features
 
-- Shows available buses with route, departure time, and fare
-- Checks which seats are booked and which are free
-- Books tickets using passenger details
-- Applies age-based fares: 50% off for children under 12, 30% off for
-  seniors (60+)
-- Cancels a booking and frees the seat
-- Looks up a booking by booking ID, or searches by passenger name
-- Saves bookings to `bookings.txt` so they're still there next time you run it
+🚌 View Buses: Display available buses, routes, timings, and ticket fares.
+💺 Seat Availability: Check booked and available seats.
+🎫 Book Tickets: Reserve seats by entering passenger details.
+💰 Fare Calculation: Automatically calculate ticket fares based on passenger age.
+Children below 12 years get a 50% discount.
+Senior citizens (60 years and above) get a 30% discount.
+❌ Cancel Tickets: Cancel existing reservations and release seats.
+📋 View Booking: Display complete booking details using a booking ID.
+🔍 Search Booking: Search bookings using passenger names or booking IDs.
+💾 Data Persistence: Save and load booking information using a text file.
 
-## Current routes
+## 🛠️ Technologies Used
 
-| Bus ID | Route          | Departure | Fare |
-|--------|----------------|-----------|------|
-| B101   | Pune – Mumbai  | 08:00 AM  | ₹450 |
-| B102   | Pune – Nashik  | 09:30 AM  | ₹350 |
+Python 3
+Object-Oriented Programming (OOP)
+File Handling
+Lists, Dictionaries, and Sets
+Functions and Conditional Statements
+Exception Handling
 
-## How to run
+## 🚌 Available Bus Routes
 
-You need Python 3. There are no external libraries.
+| Bus ID | Route | Departure | Fare |
+|---|---|---|---|
+| B101 | Pune – Mumbai | 08:00 AM | ₹450 |
+| B102 | Pune – Nashik | 09:30 AM | ₹350 |
 
-```bash
-git clone https://github.com/Adiz24/[exact-repo-name].git
-cd [exact-repo-name]
+## 📂 Project Structure
+
+Bus-Reservation-System/
+│
+├── Bus_Booking_System.py
+├── README.md
+└── bookings.txt (created automatically)
+
+## 🚀 How to Run the Project
+
+Step 1: Clone the repository.
+
+git clone https://github.com/Adiz24/Bus-Reservation-System.git
+
+Step 2: Navigate to the project directory.
+
+cd Bus-Reservation-System
+
+Step 3: Run the Python file.
+
 python Bus_Booking_System.py
-```
 
-`bookings.txt` is created automatically on the first booking.
+Step 4: Follow the menu displayed in the terminal to use the system.
 
-## Example run
+## 📚 Concepts Practiced
 
-```text
-[paste a real terminal output here: show the menu and one booking]
-```
+Classes and Objects
+Constructors (__init__)
+Functions and Modular Programming
+File Handling (open, read, write)
+Exception Handling (try-except)
+Data Structures (List, Dictionary, Set)
+Data Validation and Conditional Logic
 
-## How it's built
+## 🔮 Future Improvements
 
-- A [class name] class holds [what it stores], and [other class] handles
-  [what it does].
-- I used [a dictionary / set / list] to track seats because [your reason].
-- Bookings are saved in `bookings.txt` as [describe the format briefly].
+Add a Graphical User Interface (GUI).
+Integrate a database such as MySQL.
+Add more bus routes and schedules.
+Implement online payment functionality.
+Add an admin panel for bus management.
 
-## Problems I ran into
+## 👨‍💻 Author
 
-- [One real bug or design problem, and how you fixed it.
-  For example: what went wrong when you cancelled a ticket, or when
-  the program was restarted.]
+Aditya Gupta
 
-## What I'd improve
+GitHub: Adiz24
 
-- Move bookings from a text file to a database such as MySQL
-- Add more routes
-- Add a simple GUI
+---
+
+⭐ If you find this project useful, feel free to star the repository!
+can you help me made it better
