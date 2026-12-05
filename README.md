@@ -1,85 +1,140 @@
 # 🚌 Bus Reservation System
 
-A console-based Bus Reservation System developed using Python. This project allows users to view available buses, check seat availability, book tickets, cancel reservations, and search booking details.
+## About the Project
 
-## 📌 Features
+A console-based **Bus Reservation System** developed using Python. This project allows users to manage bus reservations through an interactive menu-driven interface.
 
-🚌 View Buses: Display available buses, routes, timings, and ticket fares.
-💺 Seat Availability: Check booked and available seats.
-🎫 Book Tickets: Reserve seats by entering passenger details.
-💰 Fare Calculation: Automatically calculate ticket fares based on passenger age.
-Children below 12 years get a 50% discount.
-Senior citizens (60 years and above) get a 30% discount.
-❌ Cancel Tickets: Cancel existing reservations and release seats.
-📋 View Booking: Display complete booking details using a booking ID.
-🔍 Search Booking: Search bookings using passenger names or booking IDs.
-💾 Data Persistence: Save and load booking information using a text file.
+Users can view available buses, check seat availability, book tickets, cancel reservations, and search booking details. The system also supports age-based fare discounts and file handling to maintain booking records.
 
-## 🛠️ Technologies Used
+## Features
 
-Python 3
-Object-Oriented Programming (OOP)
-File Handling
-Lists, Dictionaries, and Sets
-Functions and Conditional Statements
-Exception Handling
+- **View Buses:** Display available buses, routes, departure timings, and ticket fares.
+- **Seat Availability:** Check booked and available seats.
+- **Book Tickets:** Reserve seats by entering passenger details.
+- **Fare Calculation:** Calculate ticket fares based on passenger age.
+  - Children below 12 years receive a 50% discount.
+  - Senior citizens aged 60 years and above receive a 30% discount.
+- **Cancel Tickets:** Cancel existing reservations and release seats.
+- **View Booking:** Display complete booking details using a booking ID.
+- **Search Booking:** Search reservations using passenger names or booking IDs.
+- **Data Persistence:** Save and retrieve booking information using a text file.
 
-## 🚌 Available Bus Routes
+## Available Bus Routes
 
 | Bus ID | Route | Departure | Fare |
 |---|---|---|---|
-| B101 | Pune – Mumbai | 08:00 AM | ₹450 |
-| B102 | Pune – Nashik | 09:30 AM | ₹350 |
+| B101 | Pune – Mumbai | 08:00 AM | Rs. 450 |
+| B102 | Pune – Nashik | 09:30 AM | Rs. 350 |
 
-## 📂 Project Structure
+## Project Structure
 
-Bus-Reservation-System/
+```text
+Bus-Booking-System/
 │
 ├── Bus_Booking_System.py
 ├── README.md
-└── bookings.txt (created automatically)
+└── bookings.txt
+```
 
-## 🚀 How to Run the Project
+**Note:** `bookings.txt` is created automatically when booking data is saved, if it does not already exist.
 
-Step 1: Clone the repository.
+## Getting Started
 
-git clone https://github.com/Adiz24/Bus-Reservation-System.git
+### 1. Clone the Repository
 
-Step 2: Navigate to the project directory.
+```bash
+git clone https://github.com/Adiz24/Bus-Booking-System.git
+```
 
-cd Bus-Reservation-System
+### 2. Navigate to the Project Folder
 
-Step 3: Run the Python file.
+```bash
+cd Bus-Booking-System
+```
 
+### 3. Run the Program
+
+```bash
 python Bus_Booking_System.py
+```
 
-Step 4: Follow the menu displayed in the terminal to use the system.
+**Requirements:** Python 3.x. No external libraries are required.
 
-## 📚 Concepts Practiced
+## How It's Built
 
-Classes and Objects
-Constructors (__init__)
-Functions and Modular Programming
-File Handling (open, read, write)
-Exception Handling (try-except)
-Data Structures (List, Dictionary, Set)
-Data Validation and Conditional Logic
+The project uses Object-Oriented Programming and Python data structures to manage bus reservations.
 
-## 🔮 Future Improvements
+- **Passenger Class:** Stores passenger name and age.
+- **Booking Class:** Stores booking ID, passenger object, bus ID, seat number, fare, and booking status.
+- **Dictionary:** Stores bus information, including routes, departure times, total seats, and fares.
+- **List:** Maintains booking records.
+- **Set:** Created separately for each bus in the bus-display function to track its confirmed booked seats and calculate available seats.
+- **File Handling:** The `save_data()` function stores booking records in `bookings.txt` using pipe-separated values (`|`). The `load_data()` function reads the file when the application starts and restores the booking records.
 
-Add a Graphical User Interface (GUI).
-Integrate a database such as MySQL.
-Add more bus routes and schedules.
-Implement online payment functionality.
-Add an admin panel for bus management.
+Cancelled bookings remain in the records with their status updated to `CANCELLED`.
 
-## 👨‍💻 Author
+## Sample Output
 
-Aditya Gupta
+The following output was captured by running the program with a fresh booking file.
 
-GitHub: Adiz24
+```text
+===== BUS RESERVATION SYSTEM =====
+1. View Buses
+2. View Available Seats
+3. Book Ticket
+4. Cancel Ticket
+5. View Booking
+6. Search Passenger / Booking
+7. Exit
+Enter your choice: 3
+Enter passenger name: Rahul
+Enter age: 25
+Enter Bus ID: B101
+Enter seat number: 1
 
----
+Booking successful!
+Booking ID: ST1001
+Passenger: Rahul
+Bus: B101
+Seat: 1
+Fare: Rs. 450
 
-⭐ If you find this project useful, feel free to star the repository!
-can you help me made it better
+===== BUS RESERVATION SYSTEM =====
+1. View Buses
+2. View Available Seats
+3. Book Ticket
+4. Cancel Ticket
+5. View Booking
+6. Search Passenger / Booking
+7. Exit
+Enter your choice: 4
+Enter Booking ID: ST1001
+Are you sure you want to cancel? (yes/no): yes
+Ticket cancelled. Seat is now available.
+
+===== BUS RESERVATION SYSTEM =====
+1. View Buses
+2. View Available Seats
+3. Book Ticket
+4. Cancel Ticket
+5. View Booking
+6. Search Passenger / Booking
+7. Exit
+Enter your choice: 7
+Thank you for using the Bus Reservation System.
+```
+
+## What I Learned
+
+- Implementing classes and objects to organize passenger and booking information.
+- Using dictionaries, lists, and sets to manage reservation data.
+- Checking seat availability and preventing duplicate confirmed bookings.
+- Updating booking status during ticket cancellation.
+- Saving and restoring booking records using file handling.
+- Applying conditional logic and exception handling for user inputs.
+
+## Future Improvements
+
+- Integrate MySQL to manage booking records.
+- Add more bus routes and departure schedules.
+- Develop a graphical user interface (GUI).
